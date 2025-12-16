@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LocVehicule")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b6a50e8c03a4f5b54e3cd276df4363d6b2138b7")]
 [assembly: System.Reflection.AssemblyProductAttribute("LocVehicule")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LocVehicule")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

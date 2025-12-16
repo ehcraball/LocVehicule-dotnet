@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Nathan\\source\\repos\\LocVehicule\\LocVehicule\\LocVehicule.csproj": {}
+    "C:\\Users\\noahs\\OneDrive\\Documents\\ESIEE-IT\\E3IN\\dot-net\\LocVehicule-dotnet\\LocVehicule\\LocVehicule.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Nathan\\source\\repos\\LocVehicule\\LocVehicule\\LocVehicule.csproj": {
+    "C:\\Users\\noahs\\OneDrive\\Documents\\ESIEE-IT\\E3IN\\dot-net\\LocVehicule-dotnet\\LocVehicule\\LocVehicule.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Nathan\\source\\repos\\LocVehicule\\LocVehicule\\LocVehicule.csproj",
+        "projectUniqueName": "C:\\Users\\noahs\\OneDrive\\Documents\\ESIEE-IT\\E3IN\\dot-net\\LocVehicule-dotnet\\LocVehicule\\LocVehicule.csproj",
         "projectName": "LocVehicule",
-        "projectPath": "C:\\Users\\Nathan\\source\\repos\\LocVehicule\\LocVehicule\\LocVehicule.csproj",
-        "packagesPath": "C:\\Users\\Nathan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Nathan\\source\\repos\\LocVehicule\\LocVehicule\\obj\\",
+        "projectPath": "C:\\Users\\noahs\\OneDrive\\Documents\\ESIEE-IT\\E3IN\\dot-net\\LocVehicule-dotnet\\LocVehicule\\LocVehicule.csproj",
+        "packagesPath": "C:\\Users\\noahs\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\noahs\\OneDrive\\Documents\\ESIEE-IT\\E3IN\\dot-net\\LocVehicule-dotnet\\LocVehicule\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Nathan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\noahs\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
